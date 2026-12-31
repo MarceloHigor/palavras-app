@@ -4,19 +4,19 @@
 // deste aparelho. Depois disso, funciona sem internet.
 // Ao publicar uma versão nova, troque o número do cache (v1 -> v2)
 // e os ?v= dos arquivos, para o aparelho baixar a versão nova.
-const CACHE_NAME = "palavras-v1";
+const CACHE_NAME = "palavras-v2";
 const APP_FILES = [
  "./",
- "./?v=1",
+ "./?v=2",
  "./index.html",
- "./app.css?v=1",
- "./data.js?v=1",
- "./app.js?v=1",
- "./manifest.webmanifest?v=1",
- "./icon-192.png?v=1",
- "./icon-512.png?v=1",
- "./icon-maskable-512.png?v=1",
- "./apple-touch-icon.png?v=1",
+ "./app.css?v=2",
+ "./data.js?v=2",
+ "./app.js?v=2",
+ "./manifest.webmanifest?v=2",
+ "./icon-192.png?v=2",
+ "./icon-512.png?v=2",
+ "./icon-maskable-512.png?v=2",
+ "./apple-touch-icon.png?v=2",
  "./fonts/baloo2-latin.woff2",
  "./fonts/baloo2-latin-ext.woff2",
  "./assets/pictograms/abraco.png",
